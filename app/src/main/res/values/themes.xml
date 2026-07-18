@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Arabety" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#0B6E4F</item>
+        <item name="android:navigationBarColor">#FAFDF9</item>
+        <item name="android:statusBarColor">#FAFDF9</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
+

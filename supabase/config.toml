@@ -1,0 +1,22 @@
+project_id = "arabety"
+
+[api]
+enabled = true
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+site_url = "arabety://auth"
+additional_redirect_urls = ["arabety://auth"]
+enable_signup = true
+
+[auth.sms]
+enable_signup = true
+enable_confirmations = true
+template = "Your Arabety verification code is {{ .Code }}"
+
+[realtime]
+enabled = true
+
